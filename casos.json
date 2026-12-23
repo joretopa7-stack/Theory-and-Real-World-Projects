@@ -1,0 +1,142 @@
+{
+  "Python": [
+    "Stack-Tecnologico/Python/informe.py",
+    "python3 informe.py",
+    "40.0%",
+    "200, 503, 404, 500, 204",
+    "499, 500, 599",
+    "66.7%",
+    "200",
+    "0.0%"
+  ],
+  "JavaScript": [
+    "Stack-Tecnologico/JavaScript/informe.mjs",
+    "node informe.mjs",
+    "/pedidos 2",
+    "\"/pedidos?id=1\"",
+    "\"/pedidos#fin\"",
+    "/pedidos 2",
+    "\"//example.org/pedidos\"",
+    "/pedidos 1"
+  ],
+  "Bash": [
+    "Stack-Tecnologico/Bash/informe.sh",
+    "bash informe.sh",
+    "ok=2 espera=1 otros=1",
+    "0 124 2 0",
+    "124 124",
+    "ok=0 espera=2 otros=0",
+    "0 1",
+    "ok=1 espera=0 otros=1"
+  ],
+  "Go": [
+    "Stack-Tecnologico/Go/informe.go",
+    "go run informe.go",
+    "2 1",
+    "\"mal\"",
+    "\"::ffff:10.1.2.3\"",
+    "3 0",
+    "\"127.0.0.1\"",
+    "2 0"
+  ],
+  "C": [
+    "Stack-Tecnologico/C/informe.c",
+    "gcc -std=c17 -Wall -Wextra -Werror informe.c -o informe && ./informe",
+    "1 0",
+    "{2, 65, 66}",
+    "{0}",
+    "1 0",
+    "{1, 65, 66}",
+    "0 0"
+  ],
+  "C++": [
+    "Stack-Tecnologico/C++/informe.cpp",
+    "g++ -std=c++20 -Wall -Wextra informe.cpp -o informe && ./informe",
+    "11 ms",
+    "{900, 8, 12, 10}",
+    "{1, 2}",
+    "1.5 ms",
+    "{}",
+    ""
+  ],
+  "Assembly": [
+    "Stack-Tecnologico/Assembly/informe.s",
+    "as --64 informe.s -o informe.o && ld informe.o -o informe && ./informe",
+    "1",
+    "0x01, 0xbb",
+    "0xbb, 0x01",
+    "0",
+    "0x01, 0xbc",
+    "0"
+  ],
+  "Java": [
+    "Stack-Tecnologico/Java/Informe.java",
+    "java Informe.java",
+    "1",
+    "201, 251",
+    "201, 250",
+    "0",
+    "300, 251",
+    "0"
+  ],
+  "Dart": [
+    "Stack-Tecnologico/Dart/informe.dart",
+    "dart run informe.dart",
+    "15.0 ms",
+    "' 30 ', null, '0', '-1', 'error'",
+    "null",
+    "sin datos",
+    "'0'",
+    "0.0 ms"
+  ],
+  "Php": [
+    "Stack-Tecnologico/Php/informe.php",
+    "php informe.php",
+    "25 400 400",
+    "'25', '101', ['5']",
+    "'1', '100'",
+    "1 100",
+    "'0', '3.5', null",
+    "400 400 400"
+  ],
+  "Rust": [
+    "Stack-Tecnologico/Rust/informe.rs",
+    "rustc --edition=2021 informe.rs -o informe && ./informe",
+    "2",
+    "\"443\"",
+    "\"0\"",
+    "1",
+    "\" 80\"",
+    "1"
+  ],
+  "PowerShell": [
+    "Stack-Tecnologico/PowerShell/informe.ps1",
+    "pwsh -NoProfile -File informe.ps1",
+    "web 443",
+    "Activa=$true; Origen='Any'",
+    "Activa=$false; Origen='Any'",
+    "",
+    "Activa=$true; Origen='Local'",
+    ""
+  ],
+  "Sql": [
+    "Stack-Tecnologico/Sql/informe.sql",
+    "sqlite3 :memory: < informe.sql",
+    "api,3,2",
+    "503",
+    "499",
+    "",
+    "500",
+    "api,3,2"
+  ],
+  "MongoDB": [
+    "Stack-Tecnologico/MongoDB/informe.js",
+    "mongosh \"mongodb://127.0.0.1:27017/laboratorio\" --quiet --file informe.js",
+    "api 2",
+    "abierto: false",
+    "abierto: true",
+    "api 2\nweb 1",
+    "abierto: \"true\"",
+    "api 2"
+  ]
+}

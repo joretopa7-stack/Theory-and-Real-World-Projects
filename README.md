@@ -1,190 +1,65 @@
-# ¿Qué debes conocer de un lenguaje de programación?
+# Theory and Real-World Projects
 
-Guía general para estudiar de forma organizada lenguajes como **Python, JavaScript, Java, C++, Go, PHP, Rust y Shell**. Puede adaptarse a otros lenguajes y a distintos niveles de experiencia.
+**14 guías en español para aprender con código, pruebas y proyectos**
 
-## Propósito
+Escoge un perfil y empieza por una guía. Cada carpeta contiene el código de un ejercicio, una explicación de su sintaxis, tres casos reproducibles y un proyecto para extenderlo. El [laboratorio común](Proyectos.md) conecta las cuatro especialidades en una API local.
 
-Esta guía reúne los conocimientos que conviene explorar al aprender un lenguaje: desde sus fundamentos y sintaxis hasta sus herramientas, ecosistema y buenas prácticas. Úsala como mapa de estudio y lista de comprobación, no como una lista de requisitos que debas dominar por completo antes de empezar a programar.
+## Elige una ruta
 
-## Índice
+| Perfil | Primer ejercicio | Después | Qué debes poder demostrar |
+| --- | --- | --- | --- |
+| QA | Python y Bash | JavaScript, Java, SQL y Dart | Convertir un requisito en ejemplos, automatizar límites y reproducir un defecto. |
+| Backend | Python, Java, PHP, Go o JavaScript | SQL y MongoDB, luego Rust | Validar entradas, distinguir errores de infraestructura y dominio, probar una API y modelar datos. |
+| Ciberseguridad defensiva | Bash y PowerShell | Python, C, Rust y Assembly | Revisar registros sin divulgar datos, validar tamaños y comprobar permisos con inventarios propios. |
+| Redes | Go y Bash | C, C++, Assembly y Dart | Leer direcciones y puertos, interpretar bytes, medir tiempos y separar problemas de transporte y aplicación. |
 
-1. [Fundamentos y características](#1-fundamentos-y-características-del-lenguaje)
-2. [Sintaxis y semántica](#2-sintaxis-y-semántica)
-3. [Tipos de datos y sistema de tipos](#3-tipos-de-datos-y-sistema-de-tipos)
-4. [Fundamentos de programación](#4-fundamentos-de-programación)
-5. [Estructuras de datos](#5-estructuras-de-datos)
-6. [Paradigmas de programación](#6-paradigmas-de-programación)
-7. [Modularidad y organización del código](#7-modularidad-y-organización-del-código)
-8. [Manejo de memoria y recursos](#8-manejo-de-memoria-y-recursos)
-9. [Entrada y salida de información](#9-entrada-y-salida-de-información-io)
-10. [Concurrencia y paralelismo](#10-concurrencia-y-paralelismo)
-11. [Manejo de errores y depuración](#11-manejo-de-errores-y-depuración)
-12. [Seguridad](#12-seguridad)
-13. [Herramientas y entorno de desarrollo](#13-herramientas-y-entorno-de-desarrollo)
-14. [Pruebas de software](#14-pruebas-de-software)
-15. [Ecosistema y bibliotecas](#15-ecosistema-y-bibliotecas)
-16. [Buenas prácticas y calidad del código](#16-buenas-prácticas-y-calidad-del-código)
-17. [Aplicabilidad entre lenguajes](#¿estos-conocimientos-aplican-a-todos-los-lenguajes)
-18. [Cómo utilizar esta guía](#cómo-utilizar-esta-guía)
+## Guías y archivos de práctica
 
-## Temario
+| | Tecnología | Ejercicio resuelto | Fuente |
+| --- | --- | --- | --- |
+| <img src="recursos/Python.svg" width="32" alt=""> | [Python](Stack-Tecnologico/Python/Guia_Completa_Python.md) | Medir la tasa de errores HTTP | [Código](Stack-Tecnologico/Python/informe.py) |
+| <img src="recursos/JavaScript.svg" width="32" alt=""> | [JavaScript](Stack-Tecnologico/JavaScript/Guia_Completa_JavaScript.md) | Separar rutas públicas de parámetros privados | [Código](Stack-Tecnologico/JavaScript/informe.mjs) |
+| <img src="recursos/Bash.svg" width="32" alt=""> | [Bash](Stack-Tecnologico/Bash/Guia_Completa_Bash.md) | Clasificar la salida de un proceso | [Código](Stack-Tecnologico/Bash/informe.sh) |
+| <img src="recursos/Go.svg" width="32" alt=""> | [Go](Stack-Tecnologico/Go/Guia_Completa_Go.md) | Contar direcciones privadas | [Código](Stack-Tecnologico/Go/informe.go) |
+| <img src="recursos/C.svg" width="32" alt=""> | [C](Stack-Tecnologico/C/Guia_Completa_C.md) | Leer un campo binario de longitud | [Código](Stack-Tecnologico/C/informe.c) |
+| <img src="recursos/C++.svg" width="32" alt=""> | [C++](Stack-Tecnologico/C++/Guia_Completa_Cpp.md) | Calcular la mediana de latencia | [Código](Stack-Tecnologico/C++/informe.cpp) |
+| <img src="recursos/Assembly.svg" width="32" alt=""> | [Assembly](Stack-Tecnologico/Assembly/Guia_Completa_Assembly.md) | Interpretar un puerto en orden de red | [Código](Stack-Tecnologico/Assembly/informe.s) |
+| <img src="recursos/Java.svg" width="32" alt=""> | [Java](Stack-Tecnologico/Java/Guia_Completa_Java.md) | Validar eventos antes de agregarlos | [Código](Stack-Tecnologico/Java/Informe.java) |
+| <img src="recursos/Dart.svg" width="32" alt=""> | [Dart](Stack-Tecnologico/Dart/Guia_Completa_Dart.md) | Distinguir datos ausentes de tiempos reales | [Código](Stack-Tecnologico/Dart/informe.dart) |
+| <img src="recursos/Php.svg" width="32" alt=""> | [PHP](Stack-Tecnologico/Php/Guia_Completa_Php.md) | Validar la paginación de una API | [Código](Stack-Tecnologico/Php/informe.php) |
+| <img src="recursos/Rust.svg" width="32" alt=""> | [Rust](Stack-Tecnologico/Rust/Guia_Completa_Rust.md) | Validar destinos TCP sin conectar | [Código](Stack-Tecnologico/Rust/informe.rs) |
+| <img src="recursos/PowerShell.svg" width="32" alt=""> | [PowerShell](Stack-Tecnologico/PowerShell/Guia_Completa_PowerShell.md) | Auditar reglas de un inventario | [Código](Stack-Tecnologico/PowerShell/informe.ps1) |
+| <img src="recursos/Sql.svg" width="32" alt=""> | [SQL con SQLite](Stack-Tecnologico/Sql/Guia_Completa_SQL.md) | Detectar errores por servicio | [Código](Stack-Tecnologico/Sql/informe.sql) |
+| <img src="recursos/MongoDB.svg" width="32" alt=""> | [MongoDB](Stack-Tecnologico/MongoDB/Guia_Completa_MongoDB.md) | Resumir incidencias sin guardar datos | [Código](Stack-Tecnologico/MongoDB/informe.js) |
 
-### 1. Fundamentos y características del lenguaje
+## Primer día
 
-- ¿Qué es el lenguaje y para qué fue creado?
-- ¿Qué problemas permite resolver?
-- Historia y evolución.
-- Paradigmas de programación que admite.
-- Características principales, ventajas y desventajas.
-- Casos de uso y sectores donde se utiliza.
+1. Instala Git y Python 3.10 o posterior. Las instrucciones de terminal suponen Bash en Linux, macOS o WSL. Assembly requiere Linux x86-64.
+2. Abre una terminal en una carpeta de trabajo y descarga la rama. Si ya tienes una copia actualizada, entra en su raíz y pasa a la prueba.
+3. Antes de modificar una entrada, escribe en papel qué salida esperas y por qué.
 
-### 2. Sintaxis y semántica
+```bash
+# --branch elige la rama. --single-branch limita la descarga a su historial.
+git clone --branch Conocimento_de_lenguajes_ --single-branch https://github.com/joretopa7-stack/Theory-and-Real-World-Projects.git
+# Entra en la copia que acaba de crear Git.
+cd Theory-and-Real-World-Projects
+# Ejecuta original, A y B de Python. Se detiene si una salida difiere.
+python3 verificar.py Python
+# Puedes seleccionar varias carpetas en el mismo orden que quieras probar.
+python3 verificar.py Bash Python Sql
+```
 
-- Reglas sintácticas y palabras reservadas.
-- Identificadores, comentarios, indentación y formato.
-- Expresiones, sentencias y bloques de código.
-- Sensibilidad a mayúsculas y minúsculas.
-- Diferencia entre errores sintácticos y semánticos.
+Para Sql, Python debe incluir SQLite 3.37 o posterior. Las demás guías indican el entorno correspondiente. Para MongoDB inicia antes un servidor de laboratorio en loopback. Las herramientas de ampliación como JUnit, pytest o ShellCheck son opcionales para el ejercicio resuelto.
 
-### 3. Tipos de datos y sistema de tipos
+### Cómo funciona el verificador
 
-- Tipos primitivos y compuestos.
-- Tipado estático o dinámico; tipado fuerte o débil.
-- Inferencia y conversión de tipos (*casting*).
-- Mutabilidad e inmutabilidad.
-- Valores nulos y representación de la ausencia de valores.
+[verificar.py](verificar.py) lee [casos.json](casos.json). Cada fila contiene la ruta, el comando, la salida original, el fragmento que se reemplaza y dos pares de sustitución y resultado. El verificador copia el código a una carpeta temporal, cambia solo ese fragmento y compara la salida exacta salvo el salto final. Para SQLite ejecuta el SQL en memoria y omite las directivas de consola. Revisa los comandos antes de ejecutar casos modificados por terceros. Las carpetas temporales aíslan archivos, pero los programas conservan los permisos de tu usuario.
 
-### 4. Fundamentos de programación
+### Herramientas y recursos
 
-- Variables y constantes.
-- Tipos de datos y operadores aritméticos, lógicos y relacionales.
-- Condicionales, ciclos e iteraciones.
-- Funciones y procedimientos; parámetros y argumentos.
-- Alcance de variables (*scope*).
-- Colecciones y estructuras de datos básicas.
-- Manejo de errores y excepciones.
-- Recursividad y algoritmos.
-- Complejidad computacional y notación Big O.
+- [Git](https://git-scm.com/book/es/v2) para revisar cambios y crear una rama por ejercicio.
+- [VS Code](https://code.visualstudio.com/docs) para editar en UTF-8 y abrir una terminal en el proyecto.
+- [curl](https://curl.se/docs/manpage.html) y [Wireshark](https://www.wireshark.org/docs/) para estudiar solicitudes y capturas propias.
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) para convertir controles defensivos en pruebas verificables.
 
-### 5. Estructuras de datos
-
-- Arrays y listas; tuplas; diccionarios y mapas; conjuntos (*sets*).
-- Pilas (*stacks*), colas (*queues*) y listas enlazadas.
-- Árboles, grafos y tablas hash.
-- Distingue las estructuras integradas en el lenguaje de las que se implementan mediante bibliotecas.
-
-### 6. Paradigmas de programación
-
-- Programación imperativa, estructurada y procedimental.
-- Programación orientada a objetos (POO).
-- Programación funcional y declarativa.
-- Programación reactiva y concurrente.
-
-### 7. Modularidad y organización del código
-
-- Módulos, paquetes y bibliotecas.
-- Importaciones y exportaciones.
-- Separación de responsabilidades y organización de proyectos.
-- Reutilización de código y encapsulamiento.
-
-### 8. Manejo de memoria y recursos
-
-- Gestión de memoria: *Stack* y *Heap*.
-- Asignación y liberación de memoria.
-- Recolección de basura (*Garbage Collector*), si corresponde.
-- Referencias y punteros.
-- Gestión de recursos y prevención de fugas de memoria.
-
-### 9. Entrada y salida de información (I/O)
-
-- Entrada por teclado y salida por consola.
-- Lectura y escritura de archivos.
-- Manejo de rutas y flujos de entrada y salida.
-- Serialización y deserialización.
-- Formatos comunes: JSON, XML y CSV.
-
-### 10. Concurrencia y paralelismo
-
-- Procesos e hilos (*threads*).
-- Programación asíncrona.
-- Sincronización y comunicación entre procesos.
-- Condiciones de carrera y gestión de tareas concurrentes.
-
-### 11. Manejo de errores y depuración
-
-- Tipos de errores y excepciones.
-- Captura y propagación de errores.
-- Depuración (*debugging*) y puntos de interrupción (*breakpoints*).
-- Trazas de ejecución (*stack trace*), *logging* y validación de datos.
-
-### 12. Seguridad
-
-- Validación y sanitización de entradas.
-- Gestión de credenciales y almacenamiento seguro de contraseñas.
-- Protección de información sensible y gestión de permisos.
-- Vulnerabilidades comunes y uso de dependencias seguras.
-
-### 13. Herramientas y entorno de desarrollo
-
-- Instalación del lenguaje.
-- Intérprete, compilador y entorno de ejecución (*runtime*).
-- Terminal, Shell, IDE y editores de código.
-- Administradores de paquetes y gestores de dependencias.
-- Variables de entorno y configuración del entorno.
-
-### 14. Pruebas de software
-
-- Pruebas unitarias, de integración y funcionales.
-- Pruebas automatizadas y *frameworks* de testing.
-- Cobertura de código.
-- Mocks y stubs.
-
-### 15. Ecosistema y bibliotecas
-
-- Biblioteca estándar y bibliotecas externas.
-- Frameworks y administradores de paquetes.
-- Documentación oficial y comunidad.
-- Recursos de aprendizaje, versiones y compatibilidad.
-
-### 16. Buenas prácticas y calidad del código
-
-- Convenciones de nomenclatura y estándares de codificación.
-- Legibilidad, mantenibilidad y reutilización.
-- Principios SOLID (cuando correspondan), DRY y KISS.
-- Refactorización y documentación del código.
-
-## ¿Estos conocimientos aplican a todos los lenguajes?
-
-No exactamente. Los fundamentos suelen ser transferibles, pero la sintaxis, las estructuras disponibles, los paradigmas admitidos y las herramientas dependen del diseño del lenguaje y de su entorno.
-
-| Área | Aplicabilidad general |
-|---|---|
-| Sintaxis y semántica | Todos; las reglas son diferentes. |
-| Tipos de datos | Todos; cada uno tiene su sistema de tipos. |
-| Fundamentos de programación | Prácticamente todos. |
-| Estructuras de datos | Todos; con distintas implementaciones. |
-| Paradigmas | Depende del lenguaje. |
-| Modularidad | Prácticamente todos. |
-| Gestión de memoria | Depende del lenguaje y de su *runtime*. |
-| Entrada y salida | Prácticamente todos. |
-| Concurrencia | Depende de sus capacidades y modelo de ejecución. |
-| Seguridad | Relevante en todos, según el contexto de uso. |
-| Compilación e interpretación | Depende de la implementación. |
-| Pruebas | Relevantes en todos; las herramientas varían. |
-| Ecosistema | Específico de cada lenguaje. |
-| Buenas prácticas | Relevantes en todos; las convenciones varían. |
-
-## Cómo utilizar esta guía
-
-1. Empieza por los fundamentos de programación y la sintaxis del lenguaje elegido.
-2. Practica tipos de datos, estructuras, funciones y manejo de errores.
-3. Construye programas pequeños sin depender de copiar soluciones.
-4. Aprende las herramientas, bibliotecas y pruebas habituales de su ecosistema.
-5. Profundiza en memoria, concurrencia y seguridad según las necesidades de tus proyectos.
-6. Vuelve a los temas a medida que desarrolles proyectos más complejos; no es necesario estudiarlos todos en profundidad desde el primer día.
-
-> **La meta no es memorizar un lenguaje, sino comprenderlo, utilizarlo correctamente y ser capaz de construir soluciones con él.**
-
----
-
-*Adaptado de la guía «¿Qué debes conocer de un lenguaje de programación?».*
+Los iconos locales proceden de [Devicon](https://github.com/devicons/devicon) bajo [licencia MIT](recursos/LICENSE-devicon). SQL usa el icono de SQLite. El distintivo ASM se creó para esta guía. Las marcas pertenecen a sus respectivos titulares.
