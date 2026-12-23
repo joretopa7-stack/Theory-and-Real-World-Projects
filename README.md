@@ -4,6 +4,13 @@
 
 Hay 14 tecnologías y 4 documentos independientes por tecnología. Elige una y sigue su fila de izquierda a derecha. Si empiezas sin experiencia, prueba [Python Trainee](Stack-Tecnologico/Python/01-Trainee.md). Para trabajar bases de datos puedes empezar directamente con [SQL Trainee](Stack-Tecnologico/Sql/01-Trainee.md).
 
+## Sistemas operativos y terminales
+
+| Sistema | Primeros pasos | Administración | Automatización | Operación | Referencia |
+| --- | --- | --- | --- | --- | --- |
+| [Linux](linux/terminal/README.md) | [Trainee](linux/terminal/01-Trainee.md) | [Junior](linux/terminal/02-Junior.md) | [Intermedio](linux/terminal/03-Intermedio.md) | [Senior](linux/terminal/04-Senior.md) | [Familias de Linux](linux/terminal/Distribuciones.md) |
+| [Windows](windows/terminal/README.md) | [Trainee](windows/terminal/01-Trainee.md) | [Junior](windows/terminal/02-Junior.md) | [Intermedio](windows/terminal/03-Intermedio.md) | [Senior](windows/terminal/04-Senior.md) | [Ediciones, CMD, PowerShell y WSL](windows/terminal/Entornos.md) |
+
 ## Qué se espera en cada rango
 
 Estos niveles orientan el estudio. Las empresas pueden asignar responsabilidades diferentes a cada puesto. Avanza cuando puedas demostrar la habilidad con una entrega.

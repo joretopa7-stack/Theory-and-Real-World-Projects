@@ -1,0 +1,6 @@
+api 200 80
+web 404 30
+api 503 300
+api 500 250
+web 204 251
+api 200 desconocido
