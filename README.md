@@ -1,8 +1,40 @@
 # Theory and Real-World Projects
 
-**14 guías en español para aprender con código, pruebas y proyectos**
+**[Empieza aquí si nunca has programado](Desde-cero.md)** · [Taller de herramientas por profesión](Herramientas.md) · [Proyectos de la API local](Proyectos.md)
 
-Escoge un perfil y empieza por una guía. Cada carpeta contiene el código de un ejercicio, una explicación de su sintaxis, tres casos reproducibles y un proyecto para extenderlo. El [laboratorio común](Proyectos.md) conecta las cuatro especialidades en una API local.
+Hay 14 tecnologías y 4 documentos independientes por tecnología. Elige una y sigue su fila de izquierda a derecha. Si empiezas sin experiencia, prueba [Python Trainee](Stack-Tecnologico/Python/01-Trainee.md). Para trabajar bases de datos puedes empezar directamente con [SQL Trainee](Stack-Tecnologico/Sql/01-Trainee.md).
+
+## Qué se espera en cada rango
+
+Estos niveles orientan el estudio. Las empresas pueden asignar responsabilidades diferentes a cada puesto. Avanza cuando puedas demostrar la habilidad con una entrega.
+
+| Rango | Qué aprendes | Cómo demostrarlo |
+| --- | --- | --- |
+| Trainee | Instalar, ejecutar, reconocer símbolos y seguir los datos en un programa mínimo. | Cambia un dato y predice la salida antes de ejecutar. |
+| Junior | Validar datos, interpretar errores, escribir pruebas y usar herramientas de tu perfil. | Reproduce el ejercicio resuelto, aplica el control de seguridad y entrega una prueba nueva. |
+| Intermedio | Separar responsabilidades, conectar componentes y diagnosticar fallos con autonomía. | Desarrolla el proyecto propuesto y demuestra sus criterios de aceptación. |
+| Senior | Comparar diseños, gestionar riesgos y guiar cambios compatibles. | Presenta una decisión con mediciones y ensaya cómo volver a la versión anterior. |
+
+Trainee y Junior incluyen programas resueltos. Intermedio y Senior se plantean como proyectos guiados que debes construir y defender. Cada documento diferencia QA, backend, ciberseguridad defensiva y redes.
+
+## Documentación por tecnología y rango
+
+| Tecnología | Fundamentos | Aplicación | Integración | Diseño y operación |
+| --- | --- | --- | --- | --- |
+| [Python](Stack-Tecnologico/Python/Guia_Completa_Python.md) | [Trainee](Stack-Tecnologico/Python/01-Trainee.md) | [Junior](Stack-Tecnologico/Python/02-Junior.md) | [Intermedio](Stack-Tecnologico/Python/03-Intermedio.md) | [Senior](Stack-Tecnologico/Python/04-Senior.md) |
+| [JavaScript](Stack-Tecnologico/JavaScript/Guia_Completa_JavaScript.md) | [Trainee](Stack-Tecnologico/JavaScript/01-Trainee.md) | [Junior](Stack-Tecnologico/JavaScript/02-Junior.md) | [Intermedio](Stack-Tecnologico/JavaScript/03-Intermedio.md) | [Senior](Stack-Tecnologico/JavaScript/04-Senior.md) |
+| [Bash](Stack-Tecnologico/Bash/Guia_Completa_Bash.md) | [Trainee](Stack-Tecnologico/Bash/01-Trainee.md) | [Junior](Stack-Tecnologico/Bash/02-Junior.md) | [Intermedio](Stack-Tecnologico/Bash/03-Intermedio.md) | [Senior](Stack-Tecnologico/Bash/04-Senior.md) |
+| [C](Stack-Tecnologico/C/Guia_Completa_C.md) | [Trainee](Stack-Tecnologico/C/01-Trainee.md) | [Junior](Stack-Tecnologico/C/02-Junior.md) | [Intermedio](Stack-Tecnologico/C/03-Intermedio.md) | [Senior](Stack-Tecnologico/C/04-Senior.md) |
+| [C++](Stack-Tecnologico/C++/Guia_Completa_Cpp.md) | [Trainee](Stack-Tecnologico/C++/01-Trainee.md) | [Junior](Stack-Tecnologico/C++/02-Junior.md) | [Intermedio](Stack-Tecnologico/C++/03-Intermedio.md) | [Senior](Stack-Tecnologico/C++/04-Senior.md) |
+| [Go](Stack-Tecnologico/Go/Guia_Completa_Go.md) | [Trainee](Stack-Tecnologico/Go/01-Trainee.md) | [Junior](Stack-Tecnologico/Go/02-Junior.md) | [Intermedio](Stack-Tecnologico/Go/03-Intermedio.md) | [Senior](Stack-Tecnologico/Go/04-Senior.md) |
+| [Java](Stack-Tecnologico/Java/Guia_Completa_Java.md) | [Trainee](Stack-Tecnologico/Java/01-Trainee.md) | [Junior](Stack-Tecnologico/Java/02-Junior.md) | [Intermedio](Stack-Tecnologico/Java/03-Intermedio.md) | [Senior](Stack-Tecnologico/Java/04-Senior.md) |
+| [Dart](Stack-Tecnologico/Dart/Guia_Completa_Dart.md) | [Trainee](Stack-Tecnologico/Dart/01-Trainee.md) | [Junior](Stack-Tecnologico/Dart/02-Junior.md) | [Intermedio](Stack-Tecnologico/Dart/03-Intermedio.md) | [Senior](Stack-Tecnologico/Dart/04-Senior.md) |
+| [PHP](Stack-Tecnologico/Php/Guia_Completa_Php.md) | [Trainee](Stack-Tecnologico/Php/01-Trainee.md) | [Junior](Stack-Tecnologico/Php/02-Junior.md) | [Intermedio](Stack-Tecnologico/Php/03-Intermedio.md) | [Senior](Stack-Tecnologico/Php/04-Senior.md) |
+| [Rust](Stack-Tecnologico/Rust/Guia_Completa_Rust.md) | [Trainee](Stack-Tecnologico/Rust/01-Trainee.md) | [Junior](Stack-Tecnologico/Rust/02-Junior.md) | [Intermedio](Stack-Tecnologico/Rust/03-Intermedio.md) | [Senior](Stack-Tecnologico/Rust/04-Senior.md) |
+| [PowerShell](Stack-Tecnologico/PowerShell/Guia_Completa_PowerShell.md) | [Trainee](Stack-Tecnologico/PowerShell/01-Trainee.md) | [Junior](Stack-Tecnologico/PowerShell/02-Junior.md) | [Intermedio](Stack-Tecnologico/PowerShell/03-Intermedio.md) | [Senior](Stack-Tecnologico/PowerShell/04-Senior.md) |
+| [SQL con SQLite](Stack-Tecnologico/Sql/Guia_Completa_SQL.md) | [Trainee](Stack-Tecnologico/Sql/01-Trainee.md) | [Junior](Stack-Tecnologico/Sql/02-Junior.md) | [Intermedio](Stack-Tecnologico/Sql/03-Intermedio.md) | [Senior](Stack-Tecnologico/Sql/04-Senior.md) |
+| [MongoDB](Stack-Tecnologico/MongoDB/Guia_Completa_MongoDB.md) | [Trainee](Stack-Tecnologico/MongoDB/01-Trainee.md) | [Junior](Stack-Tecnologico/MongoDB/02-Junior.md) | [Intermedio](Stack-Tecnologico/MongoDB/03-Intermedio.md) | [Senior](Stack-Tecnologico/MongoDB/04-Senior.md) |
+| [Assembly x86-64](Stack-Tecnologico/Assembly/Guia_Completa_Assembly.md) | [Trainee](Stack-Tecnologico/Assembly/01-Trainee.md) | [Junior](Stack-Tecnologico/Assembly/02-Junior.md) | [Intermedio](Stack-Tecnologico/Assembly/03-Intermedio.md) | [Senior](Stack-Tecnologico/Assembly/04-Senior.md) |
 
 ## Elige una ruta
 
@@ -13,7 +45,7 @@ Escoge un perfil y empieza por una guía. Cada carpeta contiene el código de un
 | Ciberseguridad defensiva | Bash y PowerShell | Python, C, Rust y Assembly | Revisar registros sin divulgar datos, validar tamaños y comprobar permisos con inventarios propios. |
 | Redes | Go y Bash | C, C++, Assembly y Dart | Leer direcciones y puertos, interpretar bytes, medir tiempos y separar problemas de transporte y aplicación. |
 
-## Guías y archivos de práctica
+## Código de los ejercicios Junior
 
 | | Tecnología | Ejercicio resuelto | Fuente |
 | --- | --- | --- | --- |
@@ -32,7 +64,7 @@ Escoge un perfil y empieza por una guía. Cada carpeta contiene el código de un
 | <img src="recursos/Sql.svg" width="32" alt=""> | [SQL con SQLite](Stack-Tecnologico/Sql/Guia_Completa_SQL.md) | Detectar errores por servicio | [Código](Stack-Tecnologico/Sql/informe.sql) |
 | <img src="recursos/MongoDB.svg" width="32" alt=""> | [MongoDB](Stack-Tecnologico/MongoDB/Guia_Completa_MongoDB.md) | Resumir incidencias sin guardar datos | [Código](Stack-Tecnologico/MongoDB/informe.js) |
 
-## Primer día
+## Descarga y comprobaciones de Junior
 
 1. Instala Git y Python 3.10 o posterior. Las instrucciones de terminal suponen Bash en Linux, macOS o WSL. Assembly requiere Linux x86-64.
 2. Abre una terminal en una carpeta de trabajo y descarga la rama. Si ya tienes una copia actualizada, entra en su raíz y pasa a la prueba.

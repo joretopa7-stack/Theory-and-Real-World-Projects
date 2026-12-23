@@ -40,7 +40,7 @@ El contrato exige coincidencia exacta de ruta y permite parámetros de consulta.
 # Terminal B, desde la raíz. El directorio permite importar servicio por nombre.
 cd laboratorio
 # -m carga unittest. -v muestra los nombres y el estado de las pruebas.
-python3 -B -m unittest -v
+python3 -B -m unittest -v test_servicio
 ```
 
 Las dos primeras pruebas llaman a resolver directamente. La tercera abre un puerto efímero, procesa una petición y cierra el cliente en finally incluso si falla una aserción. El servidor de la terminal A puede seguir activo.
